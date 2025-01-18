@@ -8,6 +8,8 @@ from dotenv import load_dotenv
 
 import google.generativeai as genai
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__, static_folder='static', template_folder='templates')
